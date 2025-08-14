@@ -1,5 +1,3 @@
-# Project Structure
-
 - **assets/** — Contains all the static resources of the project.  
   - **css/** — Holds the style sheets, mainly `styles.css`, where the color scheme, fonts, and layout are defined.  
   - **images/** — Stores images and icons used in the project, such as the profile picture, social media icons, and preview images.  
