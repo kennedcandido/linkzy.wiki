@@ -18,8 +18,8 @@
 
 ## Documentation Summary
 
-- [Project Structure]()
-- [Initial Setup]()
+- [Project Structure](https://github.com/kenned-candido/Linkzy/wiki/Project-Structure)
+- [Initial Setup](https://github.com/kenned-candido/Linkzy/wiki/Initial-Setup)
 - [Layout Customization]()
 - [Buttons Customization]()
 - [Images Customization]()
