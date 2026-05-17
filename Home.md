@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&pause=1000&color=B7A99A&center=true&vCenter=true&width=1000&lines=Linkzy+-+Documentation)](https://git.io/typing-svg)
 
-![Preview](https://github.com/kenned-candido/Linkzy/blob/main/assets/images/readme-preview.png)
+![Preview](https://github.com/kenned-candido/Linkzy/blob/main/docs/readme-preview.png)
 > **Live Demo:** [Click here to view](https://kenned-candido.github.io/Linkzy/)
 ---
 
